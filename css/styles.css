@@ -523,3 +523,192 @@ a {
 .site-footer a:hover {
     opacity: 80%;
 }
+
+/* ==================== RESPONSIVE ====================
+
+/* ---------- Pantallas grandes / laptops pequeñas (≤ 1024px) ---------- */
+@media (max-width: 1024px) {
+    main h1 {
+        font-size: 2.5rem;
+    }
+
+    .intro article {
+        padding-inline-start: 3rem;
+    }
+
+    .decadas,
+    .libros {
+        padding-inline: 1.5rem;
+        box-sizing: border-box;
+    }
+
+    .titulo {
+        width: 300px;
+    }
+}
+
+/* ---------- Tablets (≤ 768px) ---------- */
+@media (max-width: 768px) {
+    html {
+        scroll-padding-top: 6rem; /* el header puede ocupar más de una línea */
+    }
+
+    /* Header: el menú se centra y puede partirse en varias líneas */
+    .site-header {
+        justify-content: center;
+    }
+
+    .nav-menu ul {
+        flex-wrap: wrap;
+        justify-content: center;
+        gap: 12px 20px;
+        margin: 0;
+        padding: .75rem 1rem;
+    }
+
+    /* Intro: foto arriba, texto abajo */
+    .intro {
+        flex-direction: column;
+        align-items: center;
+        text-align: center;
+        gap: 1.5rem;
+        padding: 2rem 1.25rem 3rem;
+    }
+
+    .intro article {
+        padding-inline-start: 0;
+    }
+
+    main h1 {
+        font-size: 2.2rem;
+        margin-top: 1.5rem;
+    }
+
+    .avatar {
+        width: 160px;
+        height: 160px;
+    }
+
+    /* Secciones con aire lateral */
+    section {
+        padding-inline: 1rem;
+        box-sizing: border-box;
+    }
+
+    /* Experiencia: tabs en 2 columnas */
+    .tabs {
+        grid-template-columns: repeat(2, minmax(0, 1fr));
+    }
+
+    .experiencia li {
+        padding: .9rem 1rem 1rem;
+    }
+
+    /* Libros: 2 columnas */
+    .libros {
+        grid-template-columns: repeat(2, minmax(0, 1fr));
+        padding-inline: 1rem;
+    }
+
+    /* Carrusel */
+    .titulo {
+        width: 260px;
+        padding: 1rem 1.1rem 1.1rem;
+    }
+
+    /* Contacto */
+    .contacto {
+        padding: 1.5rem 1rem;
+    }
+}
+
+/* ---------- Móviles (≤ 480px) ---------- */
+@media (max-width: 480px) {
+    .nav-menu ul {
+        gap: 8px 16px;
+        font-size: .9rem;
+    }
+
+    main h1 {
+        font-size: 1.8rem;
+    }
+
+    main h2 {
+        font-size: 1.3rem;
+    }
+
+    .avatar {
+        width: 130px;
+        height: 130px;
+    }
+
+    /* Tabs más compactas */
+    .tab {
+        padding: .55rem .25rem;
+    }
+
+    .tab .rango {
+        font-size: .9rem;
+    }
+
+    /* En pantallas estrechas el texto justificado deja huecos feos */
+    .experiencia li,
+    .libro .sinopsis {
+        text-align: left;
+    }
+
+    .experiencia li strong {
+        font-size: .8rem;
+    }
+
+    /* Libros: 1 columna */
+    .libros {
+        grid-template-columns: minmax(0, 1fr);
+    }
+
+    .libro img {
+        max-width: 150px;
+    }
+
+    /* Carrusel: cards más estrechas y bordes difuminados más cortos */
+    .carrusel {
+        -webkit-mask-image: linear-gradient(to right, transparent, #000 3%, #000 97%, transparent);
+                mask-image: linear-gradient(to right, transparent, #000 3%, #000 97%, transparent);
+    }
+
+    .titulo {
+        width: 230px;
+        margin-right: .75rem;
+    }
+
+    .titulo h3 {
+        font-size: 1rem;
+    }
+
+    /* Contacto: una sola columna */
+    .contacto {
+        grid-template-columns: 1fr;
+        gap: 12px;
+    }
+
+    .contacto a {
+        grid-column: span 1;
+    }
+
+    /* Footer */
+    .site-footer {
+        text-align: center;
+        padding: .5rem 1rem;
+    }
+}
+
+/* ---------- Móviles muy pequeños (≤ 360px) ---------- */
+@media (max-width: 360px) {
+    .tab .rango {
+        font-size: .8rem;
+    }
+
+    .titulo {
+        width: 210px;
+    }
+}
