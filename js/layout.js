@@ -9,6 +9,6 @@ async function loadComponent(selector, url) {
 }
 
 document.addEventListener("DOMContentLoaded", () => {
-    loadComponent("#header-placeholder", "/componentes/header.html");
-    loadComponent("#footer-placeholder", "/componentes/footer.html");
+    loadComponent("#header-placeholder", "componentes/header.html");
+    loadComponent("#footer-placeholder", "componentes/footer.html");
 });
